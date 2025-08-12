@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Gen-Ai With JS — Custom Tokenizer</title>
+<link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header>
+    <h1>Gen-Ai With JS</h1>
+    <h2>Custom Tokenizer - Devashish Sharma</h2>
+    <p>Can't explain tokenizers to your mom, your 5-year-old brother, or the goldfish? No sweat — this lab makes it idiot-proof (and fish-friendly)! 🐟👩‍👦✨</p>
+  </header>
+
+  <main>
+    <section class="input-area">
+      <textarea id="inputText" placeholder="Type or paste your text here..."></textarea>
+      <button id="learnBtn">Learn Vocabulary</button>
+    </section>
+
+    <section class="special-tokens">
+      <h2>Special Tokens</h2>
+      <input type="text" id="specialToken" placeholder="Add special token"/>
+      <button id="addSpecial">Add</button>
+      <ul id="specialList"></ul>
+    </section>
+
+    <section class="results">
+      <div class="result-box">
+        <h3>Vocabulary</h3>
+        <table id="vocabTable">
+          <tr><th>Token</th><th>ID</th></tr>
+        </table>
+      </div>
+      <div class="result-box">
+        <h3>Encoding</h3>
+        <pre id="encodedOutput"></pre>
+        <button id="encodeBtn">Encode</button>
+      </div>
+      <div class="result-box">
+        <h3>Decoding</h3>
+        <pre id="decodedOutput"></pre>
+        <button id="decodeBtn">Decode</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with ❤️ with Cute Piyush Sir's Guidance</p>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
