@@ -11,7 +11,7 @@ It’s basically a simple tool where you can:
 - See how it gets split into tokens
 - Understand how AI "reads" and processes your text
 
-Super handy if you’re new to AI/ML and want to visualize tokenization in action.
+Super handy if you’re new to AI/ML and want to visualize tokenization in action.How ai models would tokenize your chat.
 
 ---
 
