@@ -1,4 +1,4 @@
-# Tokenizer Playground 🧩
+# Tokenizer Playground🧩
 
 A tiny little web app I made during class to understand how tokenization works .  
 It was honestly a super fun build — helped me clear a bunch of jargons like **tokens**, **embeddings**, and how text gets broken down for AI models.
